@@ -1,0 +1,10 @@
+# Dependencies whose install scripts may run. @parcel/watcher's only builds a
+# native file watcher that sass's --watch mode uses, which nothing here needs.
+allowBuilds:
+  '@parcel/watcher': false
+
+# The latest conventionalcommits preset renders release notes only with
+# conventional-changelog-writer 9, and the latest release-notes-generator
+# still asks for 8. Drop this once it takes 9.
+overrides:
+  conventional-changelog-writer: ^9.3.0
